@@ -1,13 +1,13 @@
 <p align="center">
-  <img src="public/favicon.svg" width="96" height="96" alt="Lazberry PLY logo">
+  <img src="public/favicon.svg" width="96" height="96" alt="Lazberry logo">
 </p>
 
-<h1 align="center">Lazberry PLY</h1>
+<h1 align="center">Lazberry</h1>
 
 <p align="center">A fast, private PLY, SPZ, LAS, and LAZ point-cloud viewer that runs entirely in your browser.</p>
 
 <p align="center">
-  <a href="https://znkim.github.io/lazberry-ply/"><strong>Open Lazberry PLY →</strong></a>
+  <a href="https://znkim.github.io/lazberry/"><strong>Open Lazberry →</strong></a>
 </p>
 
 Open a `.ply`, `.spz`, `.las`, or `.laz` file by dragging and dropping it anywhere on the
@@ -31,7 +31,7 @@ uploaded to a server.
 
 ## Open a file
 
-1. Open the [web viewer](https://znkim.github.io/lazberry-ply/).
+1. Open the [web viewer](https://znkim.github.io/lazberry/).
 2. Drag a `.ply`, `.spz`, `.las`, or `.laz` file onto the viewer, or click the drop zone
    to choose one.
 3. The file is parsed locally in your browser. No point-cloud data is uploaded.

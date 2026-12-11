@@ -1,11 +1,11 @@
 name: Bug report
-description: Report a reproducible problem in Lazberry PLY.
+description: Report a reproducible problem in Lazberry.
 title: "[Bug]: "
 labels: [bug]
 body:
   - type: markdown
     attributes:
-      value: Thanks for helping improve Lazberry PLY.
+      value: Thanks for helping improve Lazberry.
   - type: textarea
     id: description
     attributes:

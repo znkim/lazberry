@@ -1,6 +1,6 @@
 ply
 format ascii 1.0
-comment Lazberry PLY smoke-test fixture
+comment Lazberry smoke-test fixture
 element vertex 4
 property float x
 property float y

@@ -1,7 +1,15 @@
 # Changelog
 
-All notable changes to Lazberry PLY are documented here. This project follows
+All notable changes to Lazberry are documented here. This project follows
 [semantic versioning](https://semver.org/).
+
+## [0.8.2] - 2026-12-11
+
+### Changed
+
+- The project is renamed from Lazberry PLY to **Lazberry**, since it opens SPZ,
+  LAS, and LAZ files as well as PLY. The repository is now `znkim/lazberry` and
+  the web viewer lives at <https://znkim.github.io/lazberry/>.
 
 ## [0.8.1] - 2026-12-03
 
