@@ -11,7 +11,7 @@ Development is organized around GitHub Issues and pull requests.
 
 ## Versions
 
-Lazberry PLY follows semantic versioning:
+Lazberry follows semantic versioning:
 
 - Patch: backward-compatible fixes.
 - Minor: backward-compatible features or format support.
